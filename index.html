@@ -1,0 +1,1925 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Thread & Timber - Handmade crochet creations and wooden jewelry.">
+<title>Thread & Timber | Handmade With Heart</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+:root {
+    --cream:#f8f5ef;
+    --beige:#e9dfd0;
+    --brown:#594333;
+    --dark:#30251f;
+    --terracotta:#a66b50;
+    --muted:#81776c;
+    --white:#fff;
+}
+
+* {
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html {
+    scroll-behavior:smooth;
+    scroll-padding-top:85px;
+}
+
+body {
+    font-family:'DM Sans',sans-serif;
+    color:var(--dark);
+    background:var(--cream);
+    line-height:1.7;
+}
+
+a {
+    text-decoration:none;
+    color:inherit;
+}
+
+img {
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    display:block;
+}
+
+button,input,textarea {
+    font:inherit;
+}
+
+.announcement {
+    background:var(--dark);
+    color:var(--cream);
+    text-align:center;
+    padding:9px;
+    font-size:10px;
+    letter-spacing:2px;
+    text-transform:uppercase;
+}
+
+/* HEADER */
+
+header {
+    position:sticky;
+    top:0;
+    z-index:1000;
+    background:var(--cream);
+    min-height:78px;
+    padding:15px 7%;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:20px;
+    border-bottom:1px solid #e8ded1;
+}
+
+.logo {
+    font-family:'Playfair Display',serif;
+    font-size:23px;
+    font-weight:700;
+    letter-spacing:1px;
+    white-space:nowrap;
+}
+
+.logo span {
+    color:var(--terracotta);
+}
+
+nav {
+    display:flex;
+    gap:25px;
+}
+
+nav a {
+    font-size:12px;
+    font-weight:600;
+    color:var(--brown);
+    transition:.3s;
+}
+
+nav a:hover {
+    color:var(--terracotta);
+}
+
+.header-btn {
+    background:var(--brown);
+    color:white;
+    padding:11px 18px;
+    font-size:11px;
+    transition:.3s;
+}
+
+.header-btn:hover {
+    background:var(--terracotta);
+}
+
+.menu-toggle {
+    display:none;
+    background:none;
+    border:0;
+    font-size:25px;
+    color:var(--brown);
+    cursor:pointer;
+}
+
+/* CART BUTTON */
+
+.cart-button {
+    position:relative;
+    background:var(--brown);
+    color:white;
+    border:0;
+    padding:11px 16px;
+    cursor:pointer;
+    font-size:12px;
+    transition:.3s;
+}
+
+.cart-button:hover {
+    background:var(--terracotta);
+}
+
+.cart-count {
+    position:absolute;
+    top:-8px;
+    right:-8px;
+    background:var(--terracotta);
+    color:white;
+    width:21px;
+    height:21px;
+    border-radius:50%;
+    display:grid;
+    place-items:center;
+    font-size:10px;
+    font-weight:bold;
+}
+
+/* COMMON */
+
+section {
+    padding:90px 8%;
+}
+
+h1,h2,h3 {
+    font-family:'Playfair Display',serif;
+    line-height:1.2;
+    font-weight:600;
+}
+
+h2 {
+    font-size:clamp(32px,4vw,48px);
+}
+
+h1 em,h2 em {
+    color:var(--terracotta);
+}
+
+.eyebrow {
+    color:var(--terracotta);
+    font-size:10px;
+    font-weight:700;
+    letter-spacing:3px;
+    margin-bottom:18px;
+}
+
+.section-heading {
+    text-align:center;
+    max-width:650px;
+    margin:0 auto 45px;
+}
+
+.section-heading p:last-child {
+    color:var(--muted);
+    font-size:13px;
+    margin-top:15px;
+}
+
+.btn {
+    display:inline-block;
+    padding:14px 24px;
+    border:1px solid var(--brown);
+    font-size:11px;
+    font-weight:700;
+    letter-spacing:.5px;
+    transition:.3s;
+    cursor:pointer;
+}
+
+.btn-dark {
+    background:var(--brown);
+    color:white;
+}
+
+.btn-dark:hover {
+    background:var(--terracotta);
+    border-color:var(--terracotta);
+    transform:translateY(-3px);
+}
+
+.btn-outline {
+    color:var(--brown);
+}
+
+.btn-outline:hover {
+    background:var(--brown);
+    color:white;
+}
+
+.btn-light {
+    background:var(--cream);
+    color:var(--dark);
+}
+
+/* HERO */
+
+.hero {
+    background:#f1ebe1;
+    min-height:570px;
+    display:grid;
+    grid-template-columns:1fr .9fr;
+    align-items:center;
+    gap:60px;
+    padding:65px 8%;
+}
+
+.hero h1 {
+    font-size:clamp(43px,5.5vw,68px);
+    margin-bottom:22px;
+}
+
+.hero-text {
+    max-width:500px;
+    color:var(--muted);
+    font-size:14px;
+    line-height:1.9;
+}
+
+.hero-buttons {
+    display:flex;
+    flex-wrap:wrap;
+    gap:12px;
+    margin-top:28px;
+}
+
+.hero-note {
+    margin-top:25px;
+    font-size:12px;
+    color:var(--terracotta);
+}
+
+.hero-image {
+    height:430px;
+    position:relative;
+    background:var(--beige);
+}
+
+.image-tag {
+    position:absolute;
+    bottom:20px;
+    left:-15px;
+    background:var(--cream);
+    padding:13px 20px;
+    font-size:10px;
+    letter-spacing:1px;
+    font-weight:700;
+}
+
+/* HIGHLIGHTS */
+
+.highlights {
+    background:var(--brown);
+    color:white;
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    padding:30px 7%;
+    text-align:center;
+}
+
+.highlights div {
+    border-right:1px solid #ffffff30;
+    padding:10px;
+}
+
+.highlights div:last-child {
+    border:0;
+}
+
+.highlights strong {
+    display:block;
+    font-family:'Playfair Display',serif;
+    font-size:22px;
+}
+
+.highlights span {
+    display:block;
+    color:#e3d5c5;
+    font-size:10px;
+}
+
+/* ABOUT */
+
+.about {
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    align-items:center;
+    gap:65px;
+}
+
+.about-image {
+    height:440px;
+    background:var(--beige);
+}
+
+.about-content p:not(.eyebrow) {
+    color:var(--muted);
+    font-size:13px;
+    line-height:2;
+    margin-top:17px;
+}
+
+.text-link {
+    display:inline-block;
+    margin-top:25px;
+    border-bottom:1px solid var(--terracotta);
+    font-size:12px;
+    font-weight:700;
+    padding-bottom:5px;
+}
+
+/* PURPOSE */
+
+.purpose {
+    background:#eee6da;
+}
+
+.purpose-grid {
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:22px;
+}
+
+.purpose-card {
+    background:var(--cream);
+    padding:35px 28px;
+    text-align:center;
+    transition:.3s;
+}
+
+.purpose-card:hover {
+    transform:translateY(-7px);
+    box-shadow:0 12px 30px #30251f12;
+}
+
+.purpose-icon {
+    color:var(--terracotta);
+    font-size:32px;
+}
+
+.purpose-card h3 {
+    font-size:23px;
+    margin:15px 0;
+}
+
+.purpose-card p {
+    color:var(--muted);
+    font-size:12px;
+    line-height:1.9;
+}
+
+/* COLLECTIONS */
+
+.collection-grid {
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:25px;
+}
+
+.collection-card {
+    height:420px;
+    position:relative;
+    overflow:hidden;
+    background:var(--beige);
+}
+
+.collection-card img {
+    transition:transform .6s;
+}
+
+.collection-card:hover img {
+    transform:scale(1.06);
+}
+
+.collection-overlay {
+    position:absolute;
+    inset:0;
+    padding:30px;
+    display:flex;
+    flex-direction:column;
+    justify-content:flex-end;
+    color:white;
+    background:linear-gradient(transparent 20%,#19130fcc);
+}
+
+.collection-overlay span {
+    font-size:9px;
+    letter-spacing:2px;
+}
+
+.collection-overlay h3 {
+    font-size:34px;
+    margin:10px 0;
+}
+
+.collection-overlay p {
+    font-size:12px;
+    margin-bottom:15px;
+}
+
+.collection-overlay strong {
+    font-size:11px;
+}
+
+/* PRODUCTS */
+
+.products {
+    background:#f1ebe1;
+}
+
+.product-grid {
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:20px;
+}
+
+.product-card {
+    background:var(--cream);
+    transition:.3s;
+}
+
+.product-card:hover {
+    transform:translateY(-6px);
+    box-shadow:0 12px 30px #30251f15;
+}
+
+.product-image {
+    height:250px;
+    position:relative;
+    background:var(--beige);
+    overflow:hidden;
+}
+
+.product-image img {
+    transition:.5s;
+}
+
+.product-card:hover img {
+    transform:scale(1.05);
+}
+
+.product-label {
+    position:absolute;
+    top:13px;
+    left:13px;
+    background:var(--cream);
+    padding:6px 10px;
+    font-size:8px;
+    letter-spacing:1px;
+    font-weight:700;
+}
+
+.product-info {
+    padding:20px;
+}
+
+.product-category {
+    font-size:9px;
+    color:var(--terracotta);
+    font-weight:700;
+    letter-spacing:1px;
+}
+
+.product-info h3 {
+    font-size:19px;
+    margin:9px 0;
+}
+
+.product-description {
+    color:var(--muted);
+    font-size:11px;
+    min-height:40px;
+}
+
+/* PRICE */
+
+.product-price {
+    font-family:'Playfair Display',serif;
+    font-size:20px;
+    font-weight:700;
+    color:var(--brown);
+    margin-top:10px;
+}
+
+/* ADD TO CART */
+
+.add-cart-btn {
+    width:100%;
+    margin-top:15px;
+    background:var(--brown);
+    color:white;
+    border:none;
+    padding:12px;
+    cursor:pointer;
+    font-size:11px;
+    font-weight:700;
+    transition:.3s;
+}
+
+.add-cart-btn:hover {
+    background:var(--terracotta);
+}
+
+.product-note {
+    text-align:center;
+    color:var(--muted);
+    font-size:12px;
+    margin-top:30px;
+}
+
+/* WHY */
+
+.why-grid {
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:20px;
+    text-align:center;
+}
+
+.why-item {
+    padding:15px;
+}
+
+.why-item span {
+    font-size:35px;
+    color:var(--terracotta);
+}
+
+.why-item h3 {
+    font-size:19px;
+    margin:13px 0 8px;
+}
+
+.why-item p {
+    font-size:12px;
+    color:var(--muted);
+}
+
+/* PROCESS */
+
+.process {
+    background:#eee6da;
+}
+
+.process-grid {
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:20px;
+}
+
+.process-step {
+    padding:25px;
+    border-top:1px solid #d7c5ae;
+}
+
+.process-step span {
+    color:var(--terracotta);
+    font-family:'Playfair Display',serif;
+    font-size:32px;
+}
+
+.process-step h3 {
+    font-size:21px;
+    margin:12px 0;
+}
+
+.process-step p {
+    color:var(--muted);
+    font-size:12px;
+}
+
+/* TESTIMONIAL */
+
+.testimonial {
+    background:var(--brown);
+    color:white;
+    text-align:center;
+    padding:85px 15%;
+}
+
+.testimonial .eyebrow {
+    color:#e0b99e;
+}
+
+.quote-mark {
+    font-family:'Playfair Display',serif;
+    font-size:75px;
+    color:#d6a68b;
+    height:65px;
+}
+
+.testimonial blockquote {
+    font-family:'Playfair Display',serif;
+    font-size:clamp(23px,3vw,34px);
+    line-height:1.5;
+    margin:15px auto 25px;
+}
+
+.quote-author {
+    font-size:9px;
+    letter-spacing:2px;
+    color:#e0b99e;
+}
+
+/* CONTACT */
+
+.contact {
+    display:grid;
+    grid-template-columns:.9fr 1fr;
+    gap:70px;
+    background:#f1ebe1;
+}
+
+.contact-content > p:not(.eyebrow) {
+    color:var(--muted);
+    font-size:13px;
+    margin-top:18px;
+}
+
+.contact-detail {
+    display:flex;
+    gap:15px;
+    align-items:center;
+    margin-top:25px;
+}
+
+.contact-detail span {
+    width:42px;
+    height:42px;
+    background:var(--beige);
+    display:grid;
+    place-items:center;
+    color:var(--terracotta);
+}
+
+.contact-detail small {
+    color:var(--terracotta);
+    font-size:9px;
+    font-weight:700;
+    letter-spacing:1px;
+}
+
+.contact-detail p {
+    font-size:12px;
+}
+
+/* CONTACT FORM */
+
+.contact-form {
+    background:var(--cream);
+    padding:32px;
+}
+
+.contact-form h3 {
+    font-size:25px;
+    margin-bottom:20px;
+}
+
+.contact-form label {
+    display:block;
+    font-size:11px;
+    font-weight:700;
+    margin:13px 0 6px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width:100%;
+    padding:13px;
+    border:1px solid #ded4c7;
+    background:transparent;
+    outline:none;
+    font-size:12px;
+    color:var(--dark);
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    border-color:var(--terracotta);
+}
+
+.contact-form textarea {
+    resize:vertical;
+}
+
+.form-btn {
+    width:100%;
+    margin-top:18px;
+}
+
+.form-note {
+    text-align:center;
+    color:var(--muted);
+    font-size:10px;
+    margin-top:12px;
+}
+
+/* CTA */
+
+.final-cta {
+    background:var(--terracotta);
+    color:white;
+    text-align:center;
+    padding:75px 20px;
+}
+
+.final-cta .eyebrow {
+    color:#f1dfd2;
+}
+
+.final-cta h2 {
+    margin:15px 0 28px;
+}
+
+.final-cta h2 em {
+    color:#f3dfce;
+}
+
+/* FOOTER */
+
+footer {
+    background:var(--dark);
+    color:#f7f1e8;
+    padding:55px 8% 20px;
+}
+
+.footer-main {
+    display:grid;
+    grid-template-columns:2fr 1fr 1fr;
+    gap:40px;
+    padding-bottom:40px;
+}
+
+.footer-logo {
+    display:inline-block;
+    margin-bottom:15px;
+}
+
+.footer-main p {
+    color:#c2b5a6;
+    font-size:11px;
+}
+
+.footer-main h4 {
+    font-family:'Playfair Display',serif;
+    font-size:18px;
+    margin-bottom:15px;
+}
+
+.footer-main a:not(.logo) {
+    display:block;
+    color:#c2b5a6;
+    font-size:11px;
+    margin:10px 0;
+}
+
+.footer-main a:hover {
+    color:white;
+}
+
+.footer-bottom {
+    border-top:1px solid #ffffff25;
+    padding-top:20px;
+    display:flex;
+    justify-content:space-between;
+    gap:15px;
+    color:#c2b5a6;
+    font-size:10px;
+}
+
+/* CART OVERLAY */
+
+.cart-overlay {
+    position:fixed;
+    inset:0;
+    background:#00000066;
+    z-index:2000;
+    display:none;
+}
+
+.cart-overlay.active {
+    display:block;
+}
+
+.cart-drawer {
+    position:absolute;
+    right:0;
+    top:0;
+    height:100%;
+    width:min(430px,95%);
+    background:var(--cream);
+    overflow-y:auto;
+    padding:25px;
+    box-shadow:-10px 0 30px #00000020;
+}
+
+.cart-header {
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    border-bottom:1px solid var(--beige);
+    padding-bottom:15px;
+}
+
+.cart-header h2 {
+    font-size:27px;
+}
+
+.close-cart {
+    background:none;
+    border:0;
+    font-size:25px;
+    cursor:pointer;
+    color:var(--brown);
+}
+
+.cart-items {
+    margin-top:20px;
+}
+
+.empty-cart {
+    text-align:center;
+    color:var(--muted);
+    padding:50px 10px;
+    font-size:13px;
+}
+
+.cart-item {
+    display:grid;
+    grid-template-columns:70px 1fr auto;
+    gap:12px;
+    align-items:center;
+    padding:15px 0;
+    border-bottom:1px solid var(--beige);
+}
+
+.cart-item img {
+    width:70px;
+    height:70px;
+}
+
+.cart-item h4 {
+    font-family:'Playfair Display',serif;
+    font-size:15px;
+}
+
+.cart-item-price {
+    color:var(--terracotta);
+    font-size:12px;
+    font-weight:bold;
+}
+
+.quantity-control {
+    display:flex;
+    align-items:center;
+    gap:7px;
+    margin-top:6px;
+}
+
+.quantity-control button {
+    width:23px;
+    height:23px;
+    border:1px solid var(--beige);
+    background:white;
+    cursor:pointer;
+}
+
+.remove-item {
+    color:#a44;
+    background:none;
+    border:0;
+    cursor:pointer;
+    font-size:10px;
+    margin-top:5px;
+}
+
+.cart-total {
+    display:flex;
+    justify-content:space-between;
+    margin:22px 0;
+    padding-top:15px;
+    border-top:2px solid var(--brown);
+    font-weight:bold;
+}
+
+.cart-total strong {
+    font-family:'Playfair Display',serif;
+    font-size:22px;
+}
+
+.checkout-box {
+    background:#eee6da;
+    padding:20px;
+    margin-top:15px;
+}
+
+.checkout-box h3 {
+    font-size:21px;
+    margin-bottom:15px;
+}
+
+.checkout-box label {
+    display:block;
+    font-size:10px;
+    font-weight:bold;
+    margin:11px 0 5px;
+}
+
+.checkout-box input,
+.checkout-box textarea {
+    width:100%;
+    border:1px solid #d5c7b6;
+    background:var(--cream);
+    padding:11px;
+    outline:none;
+    font-size:12px;
+}
+
+.checkout-box textarea {
+    resize:vertical;
+}
+
+.whatsapp-btn {
+    width:100%;
+    margin-top:15px;
+    border:0;
+    background:#25D366;
+    color:white;
+    padding:14px;
+    cursor:pointer;
+    font-size:12px;
+    font-weight:bold;
+}
+
+.whatsapp-btn:hover {
+    opacity:.9;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:1100px) {
+
+    header {
+        padding:15px 4%;
+    }
+
+    nav {
+        gap:13px;
+    }
+
+    nav a {
+        font-size:10px;
+    }
+
+    .product-grid {
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    .cart-button {
+        padding:10px 13px;
+    }
+}
+
+@media(max-width:760px) {
+
+    header {
+        flex-wrap:wrap;
+    }
+
+    .logo {
+        font-size:19px;
+    }
+
+    .menu-toggle {
+        display:block;
+        margin-left:auto;
+    }
+
+    .header-btn {
+        display:none;
+    }
+
+    nav {
+        display:none;
+        flex-direction:column;
+        width:100%;
+        gap:0;
+    }
+
+    nav.active {
+        display:flex;
+    }
+
+    nav a {
+        padding:12px 0;
+        border-top:1px solid var(--beige);
+        font-size:12px;
+    }
+
+    .cart-button {
+        order:5;
+        width:100%;
+        margin-top:5px;
+    }
+
+    .hero,
+    .about,
+    .contact {
+        grid-template-columns:1fr;
+        gap:35px;
+    }
+
+    .hero {
+        padding:55px 7%;
+    }
+
+    .hero-image {
+        height:350px;
+    }
+
+    .highlights {
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    .highlights div:nth-child(2) {
+        border-right:0;
+    }
+
+    .purpose-grid {
+        grid-template-columns:1fr;
+    }
+
+    .collection-grid {
+        grid-template-columns:1fr;
+    }
+
+    .collection-card {
+        height:360px;
+    }
+
+    .why-grid,
+    .process-grid {
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    .testimonial {
+        padding:70px 8%;
+    }
+
+    .footer-main {
+        grid-template-columns:1fr 1fr;
+    }
+
+    .footer-main > div:first-child {
+        grid-column:1/-1;
+    }
+}
+
+@media(max-width:480px) {
+
+    section {
+        padding:65px 6%;
+    }
+
+    .hero h1 {
+        font-size:43px;
+    }
+
+    .hero-image {
+        height:290px;
+    }
+
+    .hero-buttons {
+        flex-direction:column;
+    }
+
+    .hero-buttons .btn {
+        text-align:center;
+    }
+
+    .product-grid {
+        grid-template-columns:1fr;
+    }
+
+    .product-image {
+        height:290px;
+    }
+
+    .contact-form {
+        padding:22px;
+    }
+
+    .footer-main {
+        grid-template-columns:1fr;
+    }
+
+    .footer-main > div:first-child {
+        grid-column:auto;
+    }
+
+    .footer-bottom {
+        flex-direction:column;
+        text-align:center;
+    }
+
+    .cart-drawer {
+        width:100%;
+        padding:20px;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="announcement">
+    Handmade with love. Made to be treasured.
+</div>
+
+<!-- HEADER -->
+
+<header>
+
+    <a href="#home" class="logo">
+        THREAD <span>&</span> TIMBER
+    </a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Open menu">
+        ☰
+    </button>
+
+    <nav id="navMenu">
+        <a href="#home">Home</a>
+        <a href="#about">Our Story</a>
+        <a href="#collections">Collections</a>
+        <a href="#products">Products</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <a href="#products" class="header-btn">
+        Explore Shop ↗
+    </a>
+
+    <button class="cart-button" id="openCart">
+        🛒 Cart
+        <span class="cart-count" id="cartCount">0</span>
+    </button>
+
+</header>
+
+<main>
+
+<!-- HERO -->
+
+<section class="hero" id="home">
+
+    <div>
+
+        <p class="eyebrow">
+            THE ART OF HANDMADE
+        </p>
+
+        <h1>
+            Crafted by Hand.<br>
+            <em>Made with Heart.</em>
+        </h1>
+
+        <p class="hero-text">
+            Discover the beauty of handmade crochet creations and
+            timeless wooden jewelry. Every piece tells a story of
+            creativity, care and craftsmanship.
+        </p>
+
+        <div class="hero-buttons">
+
+            <a href="#products" class="btn btn-dark">
+                Explore Collection
+            </a>
+
+            <a href="#about" class="btn btn-outline">
+                Discover Our Story
+            </a>
+
+        </div>
+
+        <p class="hero-note">
+            ♡ Thoughtfully made, uniquely yours.
+        </p>
+
+    </div>
+
+    <div class="hero-image">
+
+        <img src="pic5.jpeg" alt="Thread and Timber handmade collection">
+
+        <div class="image-tag">
+            MADE WITH LOVE ♡
+        </div>
+
+    </div>
+
+</section>
+
+<!-- BRAND HIGHLIGHTS -->
+
+<div class="highlights">
+
+    <div>
+        <strong>100%</strong>
+        <span>Handmade Creations</span>
+    </div>
+
+    <div>
+        <strong>Unique</strong>
+        <span>One-of-a-kind Designs</span>
+    </div>
+
+    <div>
+        <strong>Carefully</strong>
+        <span>Selected Materials</span>
+    </div>
+
+    <div>
+        <strong>With Love</strong>
+        <span>Made for You</span>
+    </div>
+
+</div>
+
+<!-- ABOUT -->
+
+<section class="about" id="about">
+
+    <div class="about-image">
+
+        <img src="pic1.jpeg" alt="Handmade artisan craftsmanship">
+
+    </div>
+
+    <div>
+
+        <p class="eyebrow">
+            A LITTLE ABOUT US
+        </p>
+
+        <h2>
+            Where Creativity Meets <em>Craftsmanship</em>
+        </h2>
+
+        <p style="color:var(--muted);font-size:13px;line-height:2;margin-top:17px;">
+            Thread & Timber is a handmade craft brand inspired by
+            creativity, nature and the beauty of thoughtful design.
+            We bring together the softness of crochet and the natural
+            charm of wooden jewelry to create pieces that feel personal
+            and special.
+        </p>
+
+        <p style="color:var(--muted);font-size:13px;line-height:2;margin-top:17px;">
+            Every creation is made with attention to detail, patience
+            and a passion for handmade artistry. We believe that the
+            little things made with love can make everyday life more beautiful.
+        </p>
+
+        <a href="#collections" class="text-link">
+            Discover Our Collections →
+        </a>
+
+    </div>
+
+</section>
+
+<!-- MISSION VISION VALUES -->
+
+<section class="purpose">
+
+    <div class="section-heading">
+
+        <p class="eyebrow">
+            WHAT WE BELIEVE
+        </p>
+
+        <h2>
+            Our Purpose & <em>Passion</em>
+        </h2>
+
+        <p>
+            More than products, we create meaningful handmade experiences.
+        </p>
+
+    </div>
+
+    <div class="purpose-grid">
+
+        <div class="purpose-card">
+
+            <div class="purpose-icon">✿</div>
+
+            <h3>Our Mission</h3>
+
+            <p>
+                To create beautiful, high-quality handmade crochet
+                products and wooden jewelry that celebrate creativity,
+                individuality and the value of skilled craftsmanship.
+            </p>
+
+        </div>
+
+        <div class="purpose-card">
+
+            <div class="purpose-icon">✧</div>
+
+            <h3>Our Vision</h3>
+
+            <p>
+                To become a trusted handmade lifestyle brand recognized
+                for unique designs, thoughtful craftsmanship and inspiring
+                a greater appreciation for handmade products.
+            </p>
+
+        </div>
+
+        <div class="purpose-card">
+
+            <div class="purpose-icon">♡</div>
+
+            <h3>Our Values</h3>
+
+            <p>
+                Creativity, quality, authenticity and care guide
+                everything we make. We value originality and believe
+                every handmade piece deserves to be treasured.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- COLLECTIONS -->
+
+<section id="collections">
+
+    <div class="section-heading">
+
+        <p class="eyebrow">
+            MADE BY HAND, LOVED BY YOU
+        </p>
+
+        <h2>
+            Explore Our <em>Collections</em>
+        </h2>
+
+        <p>
+            Two creative worlds, one love for handmade artistry.
+        </p>
+
+    </div>
+
+    <div class="collection-grid">
+
+        <a href="#products" class="collection-card">
+
+            <img src="pic5.jpeg" alt="Handmade crochet collection">
+
+            <div class="collection-overlay">
+
+                <span>SOFT & BEAUTIFUL</span>
+
+                <h3>
+                    Crochet Creations
+                </h3>
+
+                <p>
+                    Bags, flowers and handmade accessories
+                </p>
+
+                <strong>
+                    Explore Collection →
+                </strong>
+
+            </div>
+
+        </a>
+
+        <a href="#products" class="collection-card">
+
+            <img src="pic4.jpeg" alt="Handmade wooden jewelry">
+
+            <div class="collection-overlay">
+
+                <span>NATURAL & TIMELESS</span>
+
+                <h3>
+                    Wooden Jewelry
+                </h3>
+
+                <p>
+                    Unique earrings, necklaces and more
+                </p>
+
+                <strong>
+                    Explore Collection →
+                </strong>
+
+            </div>
+
+        </a>
+
+    </div>
+
+</section>
+
+<!-- PRODUCTS -->
+
+<section class="products" id="products">
+
+    <div class="section-heading">
+
+        <p class="eyebrow">
+            A FEW OF OUR FAVORITES
+        </p>
+
+        <h2>
+            Featured <em>Creations</em>
+        </h2>
+
+        <p>
+            Handmade pieces designed to add a little joy to your day.
+        </p>
+
+    </div>
+
+    <div class="product-grid">
+
+        <!-- PRODUCT 1 -->
+
+        <article class="product-card">
+
+            <div class="product-image">
+
+                <img src="pic6.jpeg" alt="Handmade crochet bag">
+
+                <span class="product-label">
+                    HANDMADE
+                </span>
+
+            </div>
+
+            <div class="product-info">
+
+                <p class="product-category">
+                    CROCHET COLLECTION
+                </p>
+
+                <h3>
+                    Classic Crochet Bag
+                </h3>
+
+                <p class="product-description">
+                    A charming handmade bag for everyday style.
+                </p>
+
+                <div class="product-price">
+                    ৳850
+                </div>
+
+                <button
+                    class="add-cart-btn"
+                    onclick="addToCart(
+                        'Classic Crochet Bag',
+                        850,
+                        'pic6.jpeg'
+                    )">
+                    🛒 Add to Cart
+                </button>
+
+            </div>
+
+        </article>
+
+
+        <!-- PRODUCT 2 -->
+
+        <article class="product-card">
+
+            <div class="product-image">
+
+                <img src="pic7.jpeg" alt="Crochet flower bouquet">
+
+                <span class="product-label">
+                    HANDMADE
+                </span>
+
+            </div>
+
+            <div class="product-info">
+
+                <p class="product-category">
+                    CROCHET COLLECTION
+                </p>
+
+                <h3>
+                    Crochet Flower Bouquet
+                </h3>
+
+                <p class="product-description">
+                    A lovely gift that keeps its beauty.
+                </p>
+
+                <div class="product-price">
+                    ৳650
+                </div>
+
+                <button
+                    class="add-cart-btn"
+                    onclick="addToCart(
+                        'Crochet Flower Bouquet',
+                        650,
+                        'pic7.jpeg'
+                    )">
+                    🛒 Add to Cart
+                </button>
+
+            </div>
+
+        </article>
+
+
+        <!-- PRODUCT 3 -->
+
+        <article class="product-card">
+
+            <div class="product-image">
+
+                <img src="pic8.jpeg" alt="Wooden handmade earrings">
+
+                <span class="product-label">
+                    HANDMADE
+                </span>
+
+            </div>
+
+            <div class="product-info">
+
+                <p class="product-category">
+                    WOODEN JEWELRY
+                </p>
+
+                <h3>
+                    Natural Wooden Earrings
+                </h3>
+
+                <p class="product-description">
+                    Simple, elegant and inspired by nature.
+                </p>
+
+                <div class="product-price">
+                    ৳350
+                </div>
+
+                <button
+                    class="add-cart-btn"
+                    onclick="addToCart(
+                        'Natural Wooden Earrings',
+                        350,
+                        'pic8.jpeg'
+                    )">
+                    🛒 Add to Cart
+                </button>
+
+            </div>
+
+        </article>
+
+
+        <!-- PRODUCT 4 -->
+
+        <article class="product-card">
+
+            <div class="product-image">
+
+                <img src="pic2.jpeg" alt="Wooden handmade necklace">
+
+                <span class="product-label">
+                    HANDMADE
+                </span>
+
+            </div>
+
+            <div class="product-info">
+
+                <p class="product-category">
+                    WOODEN JEWELRY
+                </p>
+
+                <h3>
+                    Artisan Wooden Necklace
+                </h3>
+
+                <p class="product-description">
+                    A distinctive accessory for your collection.
+                </p>
+
+                <div class="product-price">
+                    ৳550
+                </div>
+
+                <button
+                    class="add-cart-btn"
+                    onclick="addToCart(
+                        'Artisan Wooden Necklace',
+                        550,
+                        'pic2.jpeg'
+                    )">
+                    🛒 Add to Cart
+                </button>
+
+            </div>
+
+        </article>
+
+    </div>
+
+    <p class="product-note">
+        Select your favorite products and add them to your cart.
+        Then enter your delivery information to place your order.
+    </p>
+
+</section>
+
+<!-- WHY CHOOSE US -->
+
+<section>
+
+    <div class="section-heading">
+
+        <p class="eyebrow">
+            THE THREAD & TIMBER DIFFERENCE
+        </p>
+
+        <h2>
+            Why Choose <em>Handmade?</em>
+        </h2>
+
+    </div>
+
+    <div class="why-grid">
+
+        <div class="why-item">
+            <span>✧</span>
+            <h3>Unique Designs</h3>
+            <p>Every creation has its own character and charm.</p>
+        </div>
+
+        <div class="why-item">
+            <span>♡</span>
+            <h3>Made with Care</h3>
+            <p>We pay attention to every little detail.</p>
+        </div>
+
+        <div class="why-item">
+            <span>✿</span>
+            <h3>Personal Touch</h3>
+            <p>Handmade pieces that feel thoughtful and special.</p>
+        </div>
+
+        <div class="why-item">
+            <span>❋</span>
+            <h3>Creative Craft</h3>
+            <p>We bring imagination to life through handmade art.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- PROCESS -->
+
+<section class="process">
+
+    <div class="section-heading">
+
+        <p class="eyebrow">
+            FROM OUR HANDS TO YOURS
+        </p>
+
+        <h2>
+            Made with <em>Intention</em>
+        </h2>
+
+        <p>
+            Every creation begins with an idea and ends with care.
+        </p>
+
+    </div>
+
+    <div class="process-grid">
+
+        <div class="process-step">
+            <span>01</span>
+            <h3>Imagine</h3>
+            <p>We begin with inspiration and creative ideas.</p>
+        </div>
+
+        <div class="process-step">
+            <span>02</span>
+            <h3>Create</h3>
+            <p>We carefully craft each piece by hand.</p>
+        </div>
+
+        <div class="process-step">
+            <span>03</span>
+            <h3>Perfect</h3>
+            <p>We focus on the details that make it special.</p>
+        </div>
+
+        <div class="process-step">
+            <span>04</span>
+            <h3>Deliver</h3>
+            <p>We prepare your handmade treasure with care.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- BRAND QUOTE -->
+
+<section class="testimonial">
+
+    <p class="eyebrow">
+        A NOTE ABOUT HANDMADE
+    </p>
+
+    <div class="quote-mark">
+        “
+    </div>
+
+    <blockquote>
+        The beauty of handmade is that no two pieces are exactly alike.
+        Each one carries a little creativity, patience and love.
+    </blockquote>
+
+    <p class="quote-author">
+        THE THREAD & TIMBER PHILOSOPHY
+    </p>
+
+</section>
+
+<!-- CONTACT -->
+
+<section class="contact" id="contact">
+
+    <div class="contact-content">
+
+        <p class="eyebrow">
+            LET'S CONNECT
+        </p>
+
+        <h2>
+            Have Something <em>in Mind?</em>
+        </h2>
+
+        <p>
+            Interested in our handmade creations or want to discuss
+            a custom order? We'd love to hear from you.
+        </p>
+
+        <div class="contact-detail">
+
+            <span>☎</span>
+
+            <div>
+
+                <small>
+                    PHONE
+                </small>
+
+                <p>
+                    01743393129
+                </p>
+
+            </div>
+
+        </div>
+
+        <div class="contact-detail">
+
+            <span>✉</span>
+
+            <div>
+
+                <small>
+                    EMAIL
+                </small>
+
+                <p>
+                    fatimaakter393129@gmail.com
+                </p>
+
+            </div>
+
+        </div>
+
+        <div class="contact-detail">
+
+            <span>♡</span>
+
+            <div>
+
+                <small>
+                    ORDER
+                </small>
+
+                <p>
+                    Add your favorite products to cart and order easily.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <form class="contact-form" id="contactForm">
+
+        <h3>
+            Send Us a Message
+        </h3>
+
+        <label for="name">
+            Your Name
+        </label>
+
+        <input
+            type="text"
+            id="name"
+            placeholder="Enter your name"
+            required
+        >
+
+        <label for="email">
+            Email Address
+        </label>
+
+        <input
+            type="email"
+            id="email"
+            placeholder="Enter your email"
+            required
+        >
+
+        <label for="subject">
+            Subject
+        </label>
+
+        <input
+            type="text"
+            id="subject"
+            placeholder="What are you interested in?"
+            required
+        >
+
+        <label for="message">
+            Your Message
+        </label>
+
+        <textarea
+            id="message"
+            rows="4"
+            placeholder="Write your message here..."
+            required
+        ></textarea>
+
+        <button
+            type="submit
